@@ -1,0 +1,5 @@
+<!-- Robots meta tag for SEO -->
+User-agent: *
+Allow: /
+
+Sitemap: https://yourdomain.com/sitemap.xml
